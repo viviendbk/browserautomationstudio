@@ -1,0 +1,500 @@
+102 Rue de la Gare:32569:Reims
+16 Rue de la Fontaine:28141:Rennes
+90 Rue de la Fontaine:79445:Le Havre
+116 Rue Voltaire:27830:Montpellier
+65 Rue Pasteur:78594:Reims
+122 Rue du Château:92973:Toulouse
+181 Rue du Château:58816:Le Havre
+68 Avenue des Champs-Élysées:87400:Marseille
+28 Boulevard Saint-Michel:71329:Angers
+58 Rue du Faubourg Saint-Honoré:95251:Angers
+121 Boulevard Haussmann:39518:Clermont-Ferrand
+190 Boulevard Haussmann:60378:Le Havre
+105 Rue de la Fontaine:77487:Lyon
+86 Rue de la Paix:62366:Nantes
+71 Boulevard Haussmann:47025:Rennes
+59 Rue Voltaire:95275:Lyon
+83 Rue du Général Leclerc:87764:Grenoble
+133 Rue du Faubourg Saint-Honoré:84953:Reims
+152 Rue de Rivoli:15033:Lyon
+48 Avenue de la Liberté:61554:Nantes
+22 Rue de Rivoli:47990:Le Havre
+151 Rue de la République:49634:Montpellier
+30 Rue du Faubourg Saint-Honoré:14629:Nice
+178 Boulevard Saint-Michel:69402:Montpellier
+164 Rue Voltaire:58721:Clermont-Ferrand
+96 Boulevard Haussmann:11420:Nice
+188 Rue de la Fontaine:65354:Toulouse
+23 Boulevard Saint-Michel:51888:Dijon
+175 Rue de la Gare:20690:Saint-Étienne
+37 Avenue Victor Hugo:63217:Rennes
+145 Rue du Château:25301:Saint-Étienne
+169 Rue de Rivoli:51914:Bordeaux
+151 Rue du Faubourg Saint-Honoré:25315:Saint-Étienne
+129 Rue de l'Église:91269:Aix-en-Provence
+138 Rue de Rivoli:14339:Lyon
+193 Rue des Lilas:15002:Le Havre
+35 Rue Voltaire:37396:Tours
+166 Rue de Rivoli:60363:Grenoble
+101 Rue du Moulin:48360:Clermont-Ferrand
+45 Rue de la République:70440:Toulouse
+103 Rue de l'Église:73861:Strasbourg
+121 Boulevard Saint-Michel:86664:Rennes
+148 Rue des Écoles:74660:Nantes
+83 Rue du Général Leclerc:95365:Bordeaux
+163 Rue de la Paix:20019:Clermont-Ferrand
+37 Avenue Victor Hugo:13684:Angers
+139 Rue de l'Église:45894:Saint-Étienne
+197 Rue de l'Église:58697:Rennes
+76 Rue de Rivoli:29056:Rennes
+164 Rue de la Gare:60126:Bordeaux
+139 Rue Voltaire:25053:Toulouse
+26 Rue de la République:44530:Nantes
+172 Rue du Moulin:63222:Toulouse
+42 Rue des Lilas:43120:Lille
+2 Avenue de la Liberté:83287:Lyon
+131 Rue du Moulin:32778:Saint-Étienne
+160 Rue Pasteur:59688:Saint-Étienne
+101 Rue de Lyon:94482:Lyon
+2 Rue de Lyon:73049:Nantes
+192 Rue Pasteur:60868:Lyon
+146 Rue des Lilas:22011:Grenoble
+2 Rue du Général Leclerc:81523:Angers
+126 Rue de la République:20812:Tours
+121 Rue de l'Église:84872:Clermont-Ferrand
+54 Rue du Général Leclerc:32228:Bordeaux
+91 Rue de Lyon:80407:Lyon
+184 Rue de Rivoli:82172:Bordeaux
+64 Rue de la Paix:73531:Montpellier
+166 Rue de Rivoli:60472:Dijon
+63 Boulevard Haussmann:14778:Clermont-Ferrand
+47 Rue de la Paix:89740:Bordeaux
+23 Boulevard Saint-Michel:86916:Marseille
+160 Rue de la Gare:16003:Aix-en-Provence
+187 Rue des Lilas:79313:Tours
+181 Rue du Faubourg Saint-Honoré:81396:Le Havre
+172 Avenue des Champs-Élysées:70992:Angers
+30 Rue de la République:83621:Lille
+108 Rue de Rivoli:70772:Paris
+147 Rue de l'Église:37915:Aix-en-Provence
+82 Avenue de la Liberté:85237:Nice
+36 Rue du Château:40646:Nice
+169 Rue Pasteur:33220:Dijon
+113 Boulevard Haussmann:56448:Saint-Étienne
+34 Rue Pasteur:23905:Angers
+85 Rue Pasteur:13979:Toulouse
+43 Rue de Rivoli:90416:Rennes
+75 Rue de la République:83976:Clermont-Ferrand
+192 Rue de la Gare:43457:Paris
+197 Rue du Général Leclerc:14214:Paris
+77 Rue de Rivoli:31810:Angers
+154 Rue du Château:85986:Montpellier
+110 Rue Pasteur:21590:Paris
+172 Avenue des Champs-Élysées:74266:Angers
+59 Rue de la Fontaine:81893:Bordeaux
+108 Rue de la République:89301:Saint-Étienne
+64 Rue de l'Église:67646:Reims
+52 Rue de la Paix:45869:Reims
+82 Avenue de la Liberté:41637:Nantes
+174 Boulevard Saint-Michel:20367:Nice
+183 Rue Pasteur:84373:Nantes
+55 Rue du Château:63660:Le Havre
+55 Rue de la Fontaine:88310:Rennes
+91 Boulevard Saint-Michel:72700:Nantes
+176 Rue de Rivoli:91874:Lyon
+86 Rue de la Fontaine:13460:Lille
+63 Rue de Rivoli:82317:Nantes
+146 Rue des Lilas:38616:Reims
+68 Rue de la Gare:95280:Grenoble
+86 Rue Voltaire:22396:Aix-en-Provence
+191 Rue de Lyon:90352:Montpellier
+65 Avenue Victor Hugo:33380:Nantes
+5 Rue du Moulin:91221:Marseille
+116 Rue du Moulin:76969:Montpellier
+21 Avenue de la Liberté:27442:Clermont-Ferrand
+121 Rue de Rivoli:69953:Tours
+22 Rue de Rivoli:92088:Nantes
+17 Avenue des Champs-Élysées:44953:Paris
+17 Rue du Moulin:29860:Nice
+68 Rue Pasteur:20145:Le Havre
+78 Rue du Faubourg Saint-Honoré:43703:Strasbourg
+102 Rue Voltaire:24988:Strasbourg
+101 Rue Voltaire:69265:Toulouse
+150 Rue de la Gare:66925:Marseille
+82 Rue des Lilas:83926:Grenoble
+2 Rue Pasteur:26368:Marseille
+119 Rue des Écoles:91718:Toulouse
+190 Rue Voltaire:65797:Saint-Étienne
+6 Rue de Rivoli:16960:Le Havre
+170 Rue des Écoles:22732:Nice
+58 Avenue de la Liberté:76434:Saint-Étienne
+38 Avenue de la Liberté:46056:Rennes
+161 Rue de la Fontaine:31446:Bordeaux
+110 Rue de Rivoli:25380:Grenoble
+76 Rue Pasteur:91194:Montpellier
+142 Rue de la Fontaine:77462:Tours
+180 Rue Pasteur:63247:Lyon
+108 Rue de la Fontaine:20433:Paris
+1 Rue de la Gare:43307:Le Havre
+126 Avenue Victor Hugo:69990:Grenoble
+167 Boulevard Saint-Michel:81658:Montpellier
+93 Rue du Général Leclerc:31354:Tours
+52 Rue du Château:92512:Dijon
+130 Avenue Victor Hugo:85366:Aix-en-Provence
+119 Rue des Lilas:35675:Tours
+104 Avenue Victor Hugo:92783:Paris
+41 Rue de l'Église:29684:Aix-en-Provence
+2 Rue du Général Leclerc:90857:Strasbourg
+57 Rue de l'Église:36539:Reims
+175 Rue des Écoles:12554:Tours
+26 Rue de la Fontaine:12865:Dijon
+60 Rue de la Gare:86924:Marseille
+16 Rue de l'Église:72814:Nantes
+84 Rue de la Fontaine:21504:Angers
+98 Rue des Écoles:86358:Lille
+27 Rue des Lilas:88465:Paris
+5 Avenue de la Liberté:47639:Nice
+168 Rue du Général Leclerc:63048:Lille
+158 Rue de Rivoli:52071:Bordeaux
+196 Rue de la Fontaine:54550:Strasbourg
+7 Avenue Victor Hugo:88411:Paris
+42 Rue de la République:20346:Lille
+188 Boulevard Saint-Michel:95107:Nice
+150 Avenue des Champs-Élysées:25445:Bordeaux
+3 Rue de la Fontaine:23999:Reims
+47 Rue des Lilas:40381:Nantes
+27 Rue de Rivoli:93610:Montpellier
+9 Rue des Écoles:10083:Grenoble
+14 Avenue de la Liberté:82152:Aix-en-Provence
+198 Rue du Faubourg Saint-Honoré:37861:Montpellier
+121 Rue des Écoles:77742:Nantes
+102 Rue de l'Église:90490:Dijon
+86 Rue Pasteur:51993:Nantes
+53 Rue des Écoles:85175:Strasbourg
+36 Rue de Rivoli:27483:Lille
+101 Boulevard Saint-Michel:63006:Clermont-Ferrand
+23 Avenue des Champs-Élysées:93588:Toulouse
+3 Rue de l'Église:92867:Paris
+71 Rue de la Gare:64328:Lyon
+128 Rue de la Paix:68091:Nice
+195 Boulevard Haussmann:16381:Nice
+148 Rue de la République:28218:Lille
+61 Rue de Lyon:17575:Angers
+125 Rue des Lilas:59326:Reims
+144 Rue du Château:74049:Montpellier
+130 Rue des Lilas:35222:Rennes
+146 Rue de la République:80959:Montpellier
+74 Rue de la Fontaine:81258:Paris
+87 Rue Pasteur:87945:Grenoble
+78 Rue du Château:29032:Strasbourg
+73 Rue de l'Église:26191:Paris
+159 Avenue des Champs-Élysées:56579:Saint-Étienne
+9 Rue de Lyon:37619:Dijon
+3 Rue de la Paix:14153:Dijon
+9 Avenue Victor Hugo:19195:Le Havre
+8 Boulevard Saint-Michel:50589:Grenoble
+54 Rue des Écoles:68936:Bordeaux
+149 Avenue des Champs-Élysées:30417:Paris
+167 Rue du Général Leclerc:69060:Dijon
+144 Avenue Victor Hugo:84147:Toulouse
+66 Avenue de la Liberté:79354:Tours
+54 Rue de l'Église:43291:Marseille
+57 Rue du Général Leclerc:81341:Saint-Étienne
+111 Rue de la Gare:54470:Paris
+198 Rue de la République:28376:Lyon
+106 Avenue de la Liberté:35843:Aix-en-Provence
+75 Rue du Faubourg Saint-Honoré:77343:Lyon
+53 Rue Voltaire:22039:Lyon
+150 Rue de l'Église:82734:Paris
+80 Rue de Lyon:59244:Nantes
+116 Rue des Écoles:49411:Clermont-Ferrand
+66 Rue du Château:55383:Nantes
+196 Rue du Moulin:60551:Angers
+151 Rue des Écoles:51985:Paris
+123 Rue des Lilas:12305:Aix-en-Provence
+100 Rue des Lilas:15563:Le Havre
+128 Rue Voltaire:24340:Bordeaux
+115 Rue du Château:35067:Nantes
+10 Rue de Lyon:18933:Bordeaux
+195 Boulevard Haussmann:62453:Nice
+49 Rue du Général Leclerc:60226:Clermont-Ferrand
+184 Rue du Moulin:39049:Paris
+195 Rue de Rivoli:41205:Nice
+130 Boulevard Haussmann:11895:Saint-Étienne
+163 Rue de Lyon:18220:Clermont-Ferrand
+92 Rue des Lilas:74019:Bordeaux
+140 Rue de la République:93213:Angers
+87 Rue de l'Église:28543:Rennes
+188 Rue du Moulin:23457:Clermont-Ferrand
+2 Rue de la Gare:65580:Dijon
+80 Rue de Lyon:62137:Bordeaux
+152 Rue de la République:18508:Angers
+91 Rue du Faubourg Saint-Honoré:18441:Dijon
+104 Rue Voltaire:63252:Aix-en-Provence
+9 Avenue Victor Hugo:77639:Bordeaux
+133 Rue de la République:37857:Rennes
+166 Rue de la Gare:93239:Montpellier
+69 Rue Voltaire:86513:Angers
+118 Rue du Moulin:19900:Strasbourg
+75 Boulevard Saint-Michel:82050:Lille
+77 Rue de la Paix:90607:Strasbourg
+17 Avenue de la Liberté:17541:Rennes
+34 Rue du Château:66176:Dijon
+90 Rue des Écoles:74187:Angers
+13 Rue de la Paix:62867:Grenoble
+122 Rue des Écoles:46267:Strasbourg
+30 Rue de l'Église:53441:Rennes
+21 Rue de la Paix:49585:Montpellier
+67 Rue des Lilas:60265:Rennes
+158 Avenue des Champs-Élysées:42373:Grenoble
+47 Rue de Lyon:94211:Saint-Étienne
+163 Boulevard Saint-Michel:37474:Tours
+189 Rue de l'Église:36605:Rennes
+30 Rue Voltaire:63721:Strasbourg
+89 Avenue des Champs-Élysées:67622:Dijon
+169 Avenue Victor Hugo:60247:Marseille
+120 Rue des Écoles:83896:Reims
+28 Rue du Moulin:25209:Aix-en-Provence
+130 Rue de l'Église:23452:Nice
+151 Rue Pasteur:44068:Lyon
+70 Rue de la Gare:30638:Nice
+192 Avenue Victor Hugo:16224:Dijon
+183 Rue de la République:60386:Tours
+30 Rue du Moulin:57729:Reims
+119 Rue de Rivoli:39120:Saint-Étienne
+54 Rue de la Gare:27304:Reims
+13 Rue des Écoles:50749:Rennes
+49 Avenue Victor Hugo:32202:Bordeaux
+11 Rue Pasteur:26645:Tours
+153 Rue de la République:46889:Nantes
+56 Boulevard Saint-Michel:63286:Montpellier
+136 Rue de la Gare:12609:Clermont-Ferrand
+33 Avenue Victor Hugo:71623:Lille
+181 Rue de la Paix:56626:Toulouse
+177 Rue de Lyon:29345:Nice
+184 Rue du Général Leclerc:40925:Tours
+20 Rue de la République:22350:Tours
+153 Avenue de la Liberté:71578:Lyon
+154 Rue des Écoles:65385:Montpellier
+177 Rue du Général Leclerc:47653:Dijon
+195 Avenue Victor Hugo:18043:Nantes
+122 Rue des Écoles:85912:Grenoble
+193 Rue de l'Église:23406:Paris
+83 Rue de Rivoli:15098:Lille
+90 Rue des Écoles:39993:Rennes
+10 Rue de Rivoli:67591:Dijon
+112 Rue du Faubourg Saint-Honoré:74277:Lille
+36 Rue de la Gare:20348:Saint-Étienne
+198 Boulevard Haussmann:93155:Le Havre
+133 Rue Voltaire:19550:Nantes
+46 Rue des Lilas:15315:Strasbourg
+63 Rue de la Fontaine:34699:Rennes
+104 Avenue des Champs-Élysées:77986:Clermont-Ferrand
+50 Rue du Moulin:91952:Tours
+83 Rue Pasteur:54448:Nice
+17 Rue du Château:69871:Le Havre
+52 Avenue de la Liberté:37156:Le Havre
+191 Rue du Moulin:48370:Bordeaux
+147 Rue de la République:17352:Le Havre
+24 Avenue des Champs-Élysées:66580:Montpellier
+146 Rue de Rivoli:49464:Montpellier
+88 Rue Voltaire:13584:Paris
+79 Rue de Lyon:15984:Marseille
+43 Rue des Lilas:44303:Marseille
+87 Rue de la Fontaine:30583:Angers
+196 Rue du Château:12954:Lille
+138 Rue du Faubourg Saint-Honoré:30350:Aix-en-Provence
+170 Rue de Lyon:67492:Angers
+130 Rue de la Fontaine:58161:Dijon
+162 Rue du Moulin:35795:Montpellier
+17 Rue des Lilas:26681:Marseille
+106 Boulevard Haussmann:39662:Dijon
+157 Rue de la République:64716:Marseille
+172 Rue des Lilas:18323:Lyon
+31 Rue des Écoles:95077:Le Havre
+135 Rue de la Fontaine:24982:Aix-en-Provence
+58 Rue du Général Leclerc:19471:Nice
+60 Avenue de la Liberté:90757:Tours
+135 Rue des Écoles:73633:Lille
+29 Rue du Général Leclerc:33840:Tours
+148 Avenue Victor Hugo:71492:Reims
+110 Rue de la Gare:11973:Nantes
+116 Avenue des Champs-Élysées:32419:Angers
+145 Rue du Général Leclerc:14732:Lille
+152 Boulevard Haussmann:42450:Rennes
+14 Rue du Général Leclerc:58778:Le Havre
+132 Rue Pasteur:66067:Grenoble
+11 Rue des Écoles:87910:Lille
+92 Boulevard Haussmann:64715:Dijon
+79 Rue du Faubourg Saint-Honoré:69748:Lille
+76 Rue Pasteur:51310:Clermont-Ferrand
+58 Rue de l'Église:83249:Bordeaux
+105 Boulevard Haussmann:59576:Nice
+69 Avenue Victor Hugo:84219:Dijon
+60 Rue de la Gare:40179:Nantes
+52 Rue des Écoles:41369:Lille
+58 Rue de la République:81839:Paris
+84 Rue du Faubourg Saint-Honoré:44186:Lyon
+60 Rue Voltaire:15682:Saint-Étienne
+76 Rue de la Gare:31088:Lyon
+154 Rue de la Fontaine:27284:Grenoble
+8 Rue de Rivoli:32947:Lille
+109 Rue de Rivoli:33140:Nice
+121 Rue de la Fontaine:11490:Paris
+105 Rue du Faubourg Saint-Honoré:62834:Nantes
+47 Rue Pasteur:31331:Toulouse
+113 Rue des Écoles:14248:Clermont-Ferrand
+3 Avenue de la Liberté:75296:Strasbourg
+11 Rue des Lilas:94363:Lyon
+39 Rue du Château:22514:Reims
+153 Avenue Victor Hugo:33452:Bordeaux
+116 Rue de la République:39544:Rennes
+60 Rue Voltaire:62757:Rennes
+76 Rue du Faubourg Saint-Honoré:87737:Toulouse
+128 Rue de l'Église:51792:Lille
+59 Avenue Victor Hugo:76013:Le Havre
+176 Rue Pasteur:16165:Lille
+56 Rue du Faubourg Saint-Honoré:77690:Paris
+60 Rue Voltaire:85455:Nantes
+59 Avenue Victor Hugo:25392:Le Havre
+100 Rue Voltaire:86294:Strasbourg
+84 Rue des Lilas:26296:Nantes
+84 Rue de l'Église:71419:Paris
+119 Rue de la Paix:23089:Angers
+108 Rue de la Gare:34297:Grenoble
+47 Rue Voltaire:24965:Dijon
+82 Avenue des Champs-Élysées:22888:Rennes
+140 Rue des Écoles:66595:Grenoble
+41 Avenue des Champs-Élysées:80161:Tours
+120 Rue Voltaire:28377:Toulouse
+100 Boulevard Saint-Michel:36428:Tours
+81 Avenue des Champs-Élysées:61624:Toulouse
+99 Rue de la Paix:90210:Angers
+57 Avenue Victor Hugo:35985:Dijon
+34 Rue Voltaire:13776:Lyon
+40 Rue Pasteur:55852:Toulouse
+159 Rue du Moulin:29701:Montpellier
+153 Rue de l'Église:52563:Montpellier
+133 Rue de l'Église:45630:Grenoble
+119 Avenue de la Liberté:35679:Lille
+172 Rue Voltaire:69802:Rennes
+115 Avenue de la Liberté:90714:Le Havre
+9 Rue de Rivoli:48452:Nantes
+94 Rue du Moulin:36712:Tours
+55 Avenue Victor Hugo:61040:Nice
+121 Rue des Lilas:45276:Clermont-Ferrand
+92 Rue de la Paix:20867:Strasbourg
+138 Avenue des Champs-Élysées:54257:Tours
+164 Avenue des Champs-Élysées:84578:Strasbourg
+199 Rue de l'Église:69992:Nantes
+158 Avenue de la Liberté:95298:Clermont-Ferrand
+129 Rue du Général Leclerc:80227:Lille
+189 Rue de Lyon:68504:Montpellier
+107 Rue de Rivoli:94950:Grenoble
+41 Boulevard Haussmann:65569:Aix-en-Provence
+168 Rue de la République:30462:Le Havre
+33 Rue de la Gare:64442:Paris
+67 Rue de l'Église:29664:Lille
+131 Rue de la Paix:27256:Grenoble
+174 Rue Voltaire:26355:Saint-Étienne
+16 Avenue de la Liberté:24582:Nantes
+155 Avenue des Champs-Élysées:88859:Nice
+115 Rue Voltaire:35250:Bordeaux
+111 Rue de la Fontaine:75994:Lille
+50 Rue du Château:43208:Toulouse
+50 Rue Voltaire:29815:Saint-Étienne
+153 Rue des Lilas:77918:Strasbourg
+8 Avenue des Champs-Élysées:18899:Clermont-Ferrand
+90 Rue de Rivoli:33646:Nantes
+34 Rue Pasteur:62955:Saint-Étienne
+79 Rue du Moulin:26717:Nantes
+71 Rue Voltaire:20240:Montpellier
+160 Boulevard Saint-Michel:69507:Tours
+57 Rue de la Gare:70662:Marseille
+105 Rue de la Gare:32368:Aix-en-Provence
+187 Rue de la Gare:79001:Dijon
+41 Rue de l'Église:50385:Clermont-Ferrand
+144 Avenue Victor Hugo:87672:Bordeaux
+141 Rue de la Fontaine:77440:Grenoble
+109 Boulevard Haussmann:45197:Bordeaux
+51 Rue du Faubourg Saint-Honoré:66595:Paris
+18 Rue de l'Église:62012:Dijon
+173 Rue de la Gare:68362:Nice
+125 Rue du Général Leclerc:73158:Reims
+104 Rue de la République:41285:Angers
+132 Rue Pasteur:40217:Rennes
+28 Avenue Victor Hugo:17324:Le Havre
+135 Rue du Général Leclerc:95795:Strasbourg
+145 Boulevard Haussmann:42549:Paris
+81 Rue du Général Leclerc:14896:Lyon
+164 Rue du Moulin:91866:Angers
+44 Rue de la Paix:37768:Nantes
+40 Avenue des Champs-Élysées:87624:Marseille
+93 Rue de Lyon:35090:Marseille
+152 Rue de la Gare:18519:Nice
+121 Rue des Lilas:69066:Nice
+44 Rue des Écoles:72867:Aix-en-Provence
+135 Rue de l'Église:92009:Grenoble
+64 Rue de la Fontaine:56824:Paris
+118 Rue de Lyon:39457:Tours
+57 Rue de la Fontaine:91850:Grenoble
+54 Rue de l'Église:43287:Lyon
+92 Rue du Général Leclerc:77558:Nantes
+109 Rue de Lyon:78991:Nice
+112 Rue de la République:90441:Montpellier
+92 Boulevard Saint-Michel:45084:Toulouse
+159 Rue du Château:68816:Grenoble
+165 Rue de la Paix:61020:Nantes
+41 Rue de la Paix:37626:Dijon
+30 Rue de la Gare:38436:Angers
+20 Rue de l'Église:16531:Le Havre
+40 Rue du Faubourg Saint-Honoré:31091:Dijon
+80 Rue du Général Leclerc:67722:Lille
+151 Rue de Lyon:82976:Paris
+194 Avenue de la Liberté:71856:Clermont-Ferrand
+99 Rue Pasteur:75099:Reims
+87 Rue Voltaire:17127:Saint-Étienne
+199 Rue du Général Leclerc:28343:Aix-en-Provence
+192 Rue de la Fontaine:77440:Paris
+161 Rue des Lilas:10984:Lyon
+30 Rue du Château:72971:Angers
+56 Rue des Lilas:28184:Reims
+190 Rue de la Fontaine:13494:Rennes
+52 Avenue des Champs-Élysées:95865:Clermont-Ferrand
+63 Rue de la République:19599:Saint-Étienne
+97 Rue de la République:76982:Marseille
+4 Boulevard Saint-Michel:36927:Le Havre
+39 Rue de l'Église:54494:Lyon
+87 Avenue Victor Hugo:41646:Le Havre
+136 Rue des Lilas:20916:Saint-Étienne
+100 Rue du Faubourg Saint-Honoré:59546:Lyon
+151 Avenue Victor Hugo:15405:Angers
+64 Rue du Château:89754:Bordeaux
+36 Rue Voltaire:60853:Nantes
+43 Rue de l'Église:24739:Nice
+169 Rue de la République:88317:Le Havre
+144 Rue de Lyon:42512:Tours
+42 Avenue de la Liberté:70002:Angers
+67 Rue de l'Église:43279:Tours
+185 Rue Voltaire:82115:Rennes
+184 Rue de la Gare:92196:Bordeaux
+125 Avenue des Champs-Élysées:30943:Grenoble
+123 Rue de Rivoli:86002:Nantes
+63 Rue des Lilas:68936:Tours
+150 Boulevard Saint-Michel:90400:Nantes
+12 Avenue de la Liberté:12197:Reims
+33 Rue de la Fontaine:79598:Tours
+114 Rue Voltaire:40529:Grenoble
+66 Avenue Victor Hugo:70795:Tours
+144 Avenue de la Liberté:19756:Bordeaux
+89 Boulevard Saint-Michel:67460:Bordeaux
+156 Boulevard Saint-Michel:79536:Reims
+16 Boulevard Haussmann:66448:Paris
+195 Rue des Lilas:69903:Lyon
+125 Boulevard Saint-Michel:82836:Le Havre
+100 Rue de la Paix:17232:Lyon
+56 Avenue Victor Hugo:22280:Lille
+2 Boulevard Haussmann:89294:Paris
+119 Rue Voltaire:66894:Reims
+200 Rue de la Gare:66634:Grenoble
+184 Rue de Rivoli:25296:Aix-en-Provence
